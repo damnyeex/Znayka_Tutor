@@ -1,0 +1,5 @@
+aiogram==3.0.0
+requests
+pydantic
+Jinja2
+python-dotenv
